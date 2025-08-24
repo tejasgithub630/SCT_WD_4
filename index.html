@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Smart To-Do App</title>
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+  <div class="app">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h2>My Lists</h2>
+      <ul id="lists" aria-label="lists"></ul>
+      <div class="add-list">
+        <input id="newListName" placeholder="New list name" aria-label="new-list">
+        <button id="addListBtn">Add</button>
+      </div>
+      <div class="tip">Tip: create lists to keep work & personal tasks separated.</div>
+    </aside>
+
+    <!-- Main -->
+    <main class="main">
+      <div class="top">
+        <h1 id="currentListName">Inbox</h1>
+        <div class="list-actions">
+          <button id="filterAll" class="icon">All</button>
+          <button id="filterActive" class="icon">Active</button>
+          <button id="filterCompleted" class="icon">Done</button>
+        </div>
+      </div>
+
+      <!-- Task Form -->
+      <section class="task-form" aria-label="add-or-edit-task">
+        <input type="text" id="taskTitle" class="grow" placeholder="Task title (required)" />
+        <input type="datetime-local" id="taskDue" />
+        <select id="taskListSelect" style="min-width:160px"></select>
+        <textarea id="taskDesc" placeholder="Short description (optional)"></textarea>
+        <button id="addTaskBtn">Add Task</button>
+      </section>
+
+      <!-- Tasks -->
+      <ul id="taskList" class="tasks" aria-live="polite"></ul>
+
+      <footer>Built with HTML, CSS  JavaScript </footer>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
